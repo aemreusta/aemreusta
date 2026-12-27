@@ -9,24 +9,45 @@
   
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=A50B2D;399CC8&center=true&vCenter=true&width=680&lines=AI+Engineer+%26+Project+Lead;Building+Agentic+AI+Systems;Congress+Member+of+Trabzonspor+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=A50B2D;399CC8&center=true&vCenter=true&width=680&lines=Data+Science+%26+AI+Specialist;Clinical+AI+%26+Computational+Biology;Congress+Member+of+Trabzonspor+%F0%9F%8F%86" alt="Typing SVG" />
   
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="800" height="2" />
 </div>
 
 ### 👋 Hi there, I'm Ahmet Emre Usta
 
-I am an **AI Engineer & Project Lead** specializing in **Agentic AI Systems**, **Medical Imaging**, and **Cloud-Native Architectures**. Currently leading R&D projects at **[RadioMedData](https://www.linkedin.com/company/radiomeddata/)** and consulting for **[MLPCare](https://www.linkedin.com/company/mlpcare/)**.
+I'm a **Data Science & Artificial Intelligence Specialist at [MLPCare](https://www.linkedin.com/company/mlpcare/)** and a **Machine Learning Engineer at [RadioMedData](https://www.linkedin.com/company/radiomeddata/)**. I build tools that turn Turkish radiology dictation into structured reports and study how machine learning models perform across patients and cell types.
 
-I bridge the gap between **academic research** and **production-grade engineering**, focusing on scalable AI solutions in healthcare.
+[View my one-page CV (PDF)](https://github.com/aemreusta/USTA-CV/blob/master/USTA_CV.pdf)
 
-- 🔭 I’m currently working on **Multi-Agent LLM Orchestration** and **Domain-Specific STT Fine-tuning**.
-- 🔬 Research focus: **Privacy-Preserving AI (Differential Privacy & Homomorphic Encryption)**.
-- 🤝 **Collaboration:** I am open to **Academic & Industrial collaborations**, especially in Medical AI and Privacy Tech.
+### Clinical AI
+
+- **ReportDiagno at MLPCare** — I built Go services that connect radiology and hospital information systems for **100+ users**. Our on-premises system transcribed **650,000+ dictations** from June through December 2026. In December, initial transcripts took **2.2 seconds** on average.
+- **Structured reporting** — I designed organ-specific templates using RSNA and ESR guidance and terminology from RadLex, ICD-10 and LOINC. I also support digital pathology projects at Istinye University.
+- **RadioMedData** — For a TÜBİTAK 1501 project, I adapted Whisper and NVIDIA Canary to Turkish dictation with Latin medical terms. Word error rates fell from about 50% to **10–15%** on an internal dataset.
+
+### Research in progress
+
+| Project | Research question |
+| :--- | :--- |
+| **MarrowFrame** | Can multiple instance learning distinguish myelodysplastic syndromes from normal controls across 503 bone marrow slides from 221 patients? |
+| **CytoAudit** | How well do methods that detect synthetic label errors identify blood cell images where two reviewers disagree? |
+| **ChronoPerturb** | Can sampling intermediate time points improve single-cell predictions when the number of training cells is fixed? |
+| **Virtual Cell Challenge 2026** | When does lower prediction error mask a model's failure to predict the direction of gene expression changes? |
+| **PepTriad** | How often do six co-folding methods rank a correct protein–peptide structure first across 311 targets? |
+| **Arithmetic Program Synthesis** | How few instructions can solve 1,000 arithmetic problems using just 48 registers? |
+
+### Education
+
+- **Istanbul Technical University**, Informatics Institute — M.Sc. in Computer Sciences, since September 2026
+- **Anadolu University** — Bachelor's degree in Economics, since September 2026
+- **Hacettepe University** — B.Sc. in Artificial Intelligence Engineering, graduated August 2026
+
+I welcome collaborations in medical AI, computational pathology and single-cell modeling.
 
 ---
 
-### 🚀 Featured Projects & Research
+### 🚀 Selected repositories
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
